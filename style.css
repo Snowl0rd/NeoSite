@@ -1,22 +1,22 @@
 body{
-    background-color: #3d063f;
-    color: #949292;
+    background-color: #17131F;
+    color: #E5D8C3;
     font-family: arial, sans-serif;
     margin: 20px;
 }
 
 h2{
-    color:#700974;
+    color:#BDA5D4;
     background-color: #250027;
     margin: 15px;
     padding: 10px;
-    border: 1px solid #510353;
+    border: 1px solid #654A80;
     border-radius: 10px;
 }
 
 h1{
     font-size: 50px;
-    color: #700974;
+    color: #BDA5D4;
 }
 
 
@@ -44,4 +44,14 @@ nav a:hover{
 .layout{
     display: flex;
     gap: 20px;
+}
+
+aside{
+    width: 260px;
+    background-color: #30233D;
+}
+
+main{
+    flex: 1;
+    background-color: #30233D;
 }
