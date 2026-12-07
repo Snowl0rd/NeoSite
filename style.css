@@ -24,6 +24,18 @@ p{
     font-size: 18px;
 }
 
+nav{
+    display: flex;
+    background-color: #30233D;
+    padding: 15px;
+    gap: 20px;
+}
+
+nav a{
+    color: #E5D8C3;
+    text-decoration: none;
+}
+
 .container{
     display: flex;
     gap: 15px;
