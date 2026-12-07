@@ -34,10 +34,11 @@ nav{
 nav a{
     color: #E5D8C3;
     text-decoration: none;
+    transition: color 0.2 ease;
 }
 
 nav a:hover{
-    color: #700974
+    color: #BDA5D4
 }
 
 .container{
