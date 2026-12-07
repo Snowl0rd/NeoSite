@@ -7,7 +7,6 @@ body{
 
 h2{
     color:#BDA5D4;
-    background-color: #250027;
     margin: 15px;
     padding: 10px;
     border: 1px solid #654A80;
@@ -49,9 +48,13 @@ nav a:hover{
 aside{
     width: 260px;
     background-color: #30233D;
+    padding: 20px;
+    border-radius: 10px;
 }
 
 main{
     flex: 1;
     background-color: #30233D;
+    padding: 20px;
+    border-radius: 10px;
 }
