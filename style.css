@@ -34,7 +34,7 @@ nav{
 nav a{
     color: #E5D8C3;
     text-decoration: none;
-    transition: color 0.2 ease;
+    transition: color 0.3s ease;
 }
 
 nav a:hover{
